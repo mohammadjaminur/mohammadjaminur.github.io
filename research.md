@@ -9,7 +9,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
   <h1>ML systems I've built</h1>
   <p class="lede">These projects come from my Ph.D., my M.S., and graduate coursework. They are grouped by ML technique, and each entry says what the system does and what it achieved. Paper titles, venues, and DOIs are on <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
 
-  <h2>Recommender systems &amp; learning-to-rank</h2>
+  <h2 id="ranking">Recommender systems &amp; learning-to-rank</h2>
   <p>When checking every candidate costs too much, a ranked list of what to check first does most of the work.</p>
 
   <ul class="project-groups">
@@ -26,7 +26,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
   </ul>
 
-  <h2>Online convex optimization &amp; forecasting <span style="font-weight:500;color:var(--muted)">(with Dr.&nbsp;Shaolei Ren)</span></h2>
+  <h2 id="optimization">Online convex optimization &amp; forecasting <span style="font-weight:500;color:var(--muted)">(with Dr.&nbsp;Shaolei Ren)</span></h2>
   <p>These algorithms make each allocation or scheduling decision before future demand is known.</p>
 
   <ul class="project-groups">
@@ -55,7 +55,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
   </ul>
 
-  <h2>LLMs: fine-tuning &amp; benchmarking</h2>
+  <h2 id="llms">LLMs: fine-tuning &amp; benchmarking</h2>
 
   <ul class="project-groups">
     <li>
@@ -71,7 +71,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
   </ul>
 
-  <h2>Machine unlearning</h2>
+  <h2 id="unlearning">Machine unlearning</h2>
   <p>Privacy laws let people ask for their data to be removed. Machine-unlearning methods claim to erase that data's influence from a trained model without retraining it from scratch.</p>
 
   <ul class="project-groups">
@@ -85,7 +85,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
   </ul>
 
-  <h2>Anomaly detection &amp; data poisoning <span style="font-weight:500;color:var(--muted)">(M.S. research with Dr.&nbsp;Shameek Bhattacharjee, Western Michigan University)</span></h2>
+  <h2 id="anomaly">Anomaly detection &amp; data poisoning <span style="font-weight:500;color:var(--muted)">(M.S. research with Dr.&nbsp;Shameek Bhattacharjee, Western Michigan University)</span></h2>
   <p>These detectors separate attacks and operational incidents from normal changes in transportation and power-system data. We also tested whether they stay reliable when an attacker poisons their training data.</p>
 
   <ul class="project-groups">
@@ -118,7 +118,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
   </ul>
 
-  <h2>Other projects</h2>
+  <h2 id="other">Other projects</h2>
 
   <ul class="project-groups">
     <li>

@@ -7,11 +7,11 @@ description: Mohammad Jaminur Islam's background as an AI/ML engineer, with tech
 <div class="wrap">
   <p class="kicker">About</p>
   <h1>About me</h1>
-  <p class="lede">I'm an AI/ML engineer and a Computer Science Ph.D. candidate at UC Riverside, finishing in June 2027. I build machine-learning systems that make costly decisions cheaper and more trustworthy: learning-to-rank recommenders, online convex optimization and forecasting for resource allocation, LLM fine-tuning and inference benchmarking, and tests of whether machine unlearning actually deletes data.</p>
+  <p class="lede">I'm an AI/ML engineer and a Computer Science Ph.D. candidate at UC Riverside, finishing in June 2027.</p>
 
   <p>With my Ph.D. advisor, Dr.&nbsp;Michalis Faloutsos, I build ranking systems that recommend which Internet hosts to probe for malware command-and-control (C2) servers. With Dr.&nbsp;Shaolei Ren, I worked on online optimization and forecast-driven scheduling for AI data centers and benchmarked the energy cost of LLM and generative-AI inference. During my M.S. at Western Michigan University (2021), I built anomaly detectors for transportation and smart-grid data with Dr.&nbsp;Shameek Bhattacharjee. I earned my B.Sc. from BUET in 2016, then spent three years as a backend software engineer at Reve Systems in Dhaka.</p>
 
-  <p>I'm looking for AI/ML Engineer roles starting Summer 2027. I'm also open to Applied Scientist and research positions, including postdoctoral roles, that focus on building and shipping ML systems.</p>
+  <p>I'm looking for AI/ML Engineer roles starting Summer 2027. I'm also open to Applied Scientist and research roles, including postdoctoral positions.</p>
 
   <h2>Technical skills</h2>
   <ul class="highlight-list">
@@ -86,5 +86,5 @@ description: Mohammad Jaminur Islam's background as an AI/ML engineer, with tech
   </ul>
 
   <h2>Contact</h2>
-  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="{{ '/Mohammad_Jaminur_Islam_Resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume (PDF)</a></p>
 </div>

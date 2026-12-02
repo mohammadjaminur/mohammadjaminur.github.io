@@ -52,10 +52,6 @@ description: Publications by Mohammad Jaminur Islam on online optimization, LLM 
   <h2>All publications</h2>
   <ol class="pub-list">
     <li>
-      <strong>Securing Blockchain Systems: A Layer-Oriented Survey of Threats, Vulnerability Taxonomy, and Detection Methods</strong><br>
-      Mohammad Jaminur Islam, Saminur Islam, Mahmud Hossain, Shahid Noor, S. M. Riazul Islam · <em>Future Internet</em>, vol. 17, no. 5, Art. 205, 2025
-    </li>
-    <li>
       <strong>A Case Study of Environmental Footprints for Generative AI Inference: Cloud versus Edge</strong><br>
       Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS Performance Evaluation Review</em> (AI Crossroads), 2025
     </li>
@@ -64,12 +60,16 @@ description: Publications by Mohammad Jaminur Islam on online optimization, LLM 
       Mohammad Jaminur Islam, Richard T. Meyer, Shameek Bhattacharjee · <em>IWSPA</em>, 2025 · <a href="https://doi.org/10.1145/3716815.3729009" target="_blank" rel="noopener noreferrer">DOI</a>
     </li>
     <li>
-      <strong>Equity-Aware Spatial-Temporal Workload Shifting for Sustainable AI Data Centers</strong><br>
-      Mohammad Jaminur Islam, Shaolei Ren · <em>NeurIPS Climate Change AI Workshop</em>, 2024
+      <strong>Securing Blockchain Systems: A Layer-Oriented Survey of Threats, Vulnerability Taxonomy, and Detection Methods</strong><br>
+      Mohammad Jaminur Islam, Saminur Islam, Mahmud Hossain, Shahid Noor, S. M. Riazul Islam · <em>Future Internet</em>, vol. 17, no. 5, Art. 205, 2025
     </li>
     <li>
       <strong>Online Allocation with Replenishable Budgets: Worst Case and Beyond</strong><br>
       Jianyi Yang, Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS / POMACS</em>, 2024
+    </li>
+    <li>
+      <strong>Equity-Aware Spatial-Temporal Workload Shifting for Sustainable AI Data Centers</strong><br>
+      Mohammad Jaminur Islam, Shaolei Ren · <em>NeurIPS Climate Change AI Workshop</em>, 2024
     </li>
     <li>
       <strong>Scalable Pythagorean Mean-based Incident Detection in Smart Transportation Systems</strong><br>

@@ -142,8 +142,9 @@ def build() -> None:
 
     # Copy CSS
     shutil.copy2(ROOT / "style.css", out_root / "style.css")
-    if (ROOT / "profile.jpg").exists():
-        shutil.copy2(ROOT / "profile.jpg", out_root / "profile.jpg")
+    for asset in ("profile.jpg", "photo.jpg", "favicon.svg", "Mohammad_Jaminur_Islam_Resume.pdf"):
+        if (ROOT / asset).exists():
+            shutil.copy2(ROOT / asset, out_root / asset)
 
     pages = [
         ("index.md", "/", "index.html"),
