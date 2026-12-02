@@ -64,7 +64,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
     </li>
     <li>
       <strong class="group-title">Benchmarking LLM and generative-AI inference on cloud and edge GPUs <span class="group-note">(with Dr.&nbsp;Shaolei Ren)</span></strong>
-      <p class="group-desc">A benchmarking toolkit that runs six generative models (Llama-2-7B, Stable Diffusion v1.5 and v2.1, ControlNet, Riffusion, and TrOCR) through one measurement pipeline. It records latency, GPU power, and energy per prompt on NVIDIA A100 and L4 GPUs, showing when cloud hardware is more efficient and when edge hardware uses less energy. Published in ACM SIGMETRICS Performance Evaluation Review (AI Crossroads), 2025.</p>
+      <p class="group-desc">A benchmarking toolkit that runs six generative models (Llama-2-7B, Stable Diffusion v1.5 and v2.1, ControlNet, Riffusion, and TrOCR) through one measurement pipeline. It records latency, GPU power, and energy per prompt, showing when cloud hardware is more efficient and when edge hardware uses less energy. Published in ACM SIGMETRICS Performance Evaluation Review (AI Crossroads), 2025.</p>
       <ul class="resource-links">
         <li><a href="https://github.com/mohammadjaminur/LLM_benchmarking" target="_blank" rel="noopener noreferrer">Code</a></li>
       </ul>

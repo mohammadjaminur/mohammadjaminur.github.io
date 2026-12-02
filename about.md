@@ -21,7 +21,7 @@ description: Mohammad Jaminur Islam's background as an AI/ML engineer, with tech
     </li>
     <li>
       <strong>Optimization &amp; systems</strong>
-      <p>Online convex optimization, model-predictive control, CVXPY, SciPy; GPU energy profiling on NVIDIA A100 and L4; OpenMP, MPI</p>
+      <p>Online convex optimization, model-predictive control, CVXPY, SciPy; GPU energy profiling; OpenMP, MPI</p>
     </li>
     <li>
       <strong>Languages</strong>
@@ -38,7 +38,7 @@ description: Mohammad Jaminur Islam's background as an AI/ML engineer, with tech
     <li>
       <span class="when">Fall 2022 – Present</span>
       <p class="what">Graduate Research Assistant · UC Riverside</p>
-      <p class="detail">Built learning-to-rank (LightGBM) models that recommend which hosts to probe for C2 servers, leading to 9× more confirmed detections on the same scanning budget. Built online allocation algorithms and GRU-plus-MPC schedulers for AI data centers, an LLM inference energy benchmark on A100 and L4 GPUs, and statistical and membership-inference tests of machine unlearning. I have also been a teaching assistant for six courses; see <a href="{{ '/teaching/' | relative_url }}">Teaching</a>.</p>
+      <p class="detail">Built learning-to-rank (LightGBM) models that recommend which hosts to probe for C2 servers, leading to 9× more confirmed detections on the same scanning budget. Built online allocation algorithms and GRU-plus-MPC schedulers for AI data centers, an LLM inference energy benchmark, and statistical and membership-inference tests of machine unlearning. I have also been a teaching assistant for six courses; see <a href="{{ '/teaching/' | relative_url }}">Teaching</a>.</p>
     </li>
     <li>
       <span class="when">Fall 2019 – Spring 2021</span>

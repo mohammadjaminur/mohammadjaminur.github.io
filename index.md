@@ -7,16 +7,15 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
 
 <div class="wrap wrap-wide">
   <section class="hero-card">
-    <p class="job-banner">I am looking for <strong>AI/ML Engineer</strong> roles starting Summer 2027. I am also open to <strong>Applied Scientist</strong> and research roles, including postdoctoral positions, where the work centers on building and shipping ML systems. <a href="mailto:{{ site.email }}">Get in touch</a></p>
+    <p class="job-banner">I am looking for <strong>AI/ML Engineer</strong> roles starting Summer 2027. I am also open to <strong>Applied Scientist</strong> and research roles, including postdoctoral positions. <a href="mailto:{{ site.email }}">Get in touch</a></p>
 
     <div class="profile">
     <img class="avatar avatar-lg" src="{{ '/profile.jpg' | relative_url }}" alt="Portrait of Mohammad Jaminur Islam" width="160" height="160">
     <div>
       <h1 class="profile-name">Mohammad Jaminur Islam</h1>
-      <p class="profile-pitch">I build machine-learning systems that make costly decisions cheaper and more trustworthy: what to rank first, where and when to run workloads, and how to fine-tune and measure LLMs.</p>
       <p class="profile-role">AI/ML Engineer · Ph.D. Candidate in Computer Science, UC Riverside · Available Summer 2027</p>
 
-      <p class="profile-bio">I have built learning-to-rank recommenders that decide which Internet hosts to probe first for malware servers, online convex optimization algorithms and forecast-driven schedulers for AI data centers, an energy and latency benchmark for LLM and generative-AI inference on NVIDIA A100 and L4 GPUs, and an LLM fine-tuned with SFT and GRPO to write numerically accurate code. I also test whether machine-unlearning methods actually delete data from trained models. Before my Ph.D., I spent three years as a backend software engineer shipping Java/Spring systems.</p>
+      <p class="profile-bio">I have built learning-to-rank recommenders that decide which Internet hosts to probe first for malware servers, online convex optimization algorithms and forecast-driven schedulers for AI data centers, an energy and latency benchmark for LLM and generative-AI inference, and an LLM fine-tuned with SFT and GRPO to write numerically accurate code.</p>
       <p class="tag-row">
         <span class="tag">Recommender Systems &amp; Learning-to-Rank</span>
         <span class="tag">Online Convex Optimization</span>
@@ -45,7 +44,7 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
     </li>
     <li>
       <strong>LLM &amp; generative-AI inference benchmarking</strong>
-      <p>Built a benchmarking toolkit that measures latency, GPU power, and energy per prompt for six generative models, including Llama-2-7B and Stable Diffusion, on NVIDIA A100 and L4 GPUs, showing when cloud hardware is more efficient and when edge hardware uses less energy (ACM SIGMETRICS PER 2025).</p>
+      <p>Built a benchmarking toolkit that measures latency, GPU power, and energy per prompt for six generative models, including Llama-2-7B and Stable Diffusion, showing when cloud hardware is more efficient and when edge hardware uses less energy (ACM SIGMETRICS PER 2025).</p>
     </li>
     <li>
       <strong>Machine unlearning</strong>
