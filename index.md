@@ -49,7 +49,7 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
     </li>
     <li>
       <strong>Machine unlearning</strong>
-      <p>Unlearning methods claim to erase data from a trained model without retraining. I compared "unlearned" reinforcement-learning agents with agents retrained without the data, using statistical tests and a membership-inference attack, and showed that data removed by published methods could still be detected (<em>Value Suppression Is Not Evidence of Deletion</em>, under review at IEEE SaTML 2027). I am also second author on PALMU, unlearning for self-training models (under review at ICLR 2027).</p>
+      <p>Unlearning methods claim to erase data from a trained model without retraining. I compared "unlearned" reinforcement-learning agents with agents retrained without the data, using statistical tests and a membership-inference attack, and showed that data removed by published methods could still be detected (<em>Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</em>, under review at IEEE SaTML 2027). I am also second author on PALMU, unlearning for self-training models (under review at ICLR 2027).</p>
     </li>
     <li>
       <strong>Anomaly detection <span style="font-weight:500;color:var(--muted)">(M.S. research)</span></strong>
@@ -88,7 +88,7 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
     <tbody>
       <tr>
         <td class="news-date">2026</td>
-        <td class="news-body"><em>Value Suppression Is Not Evidence of Deletion</em>, our test of whether machine-unlearning methods actually delete data from reinforcement-learning agents, is under review at IEEE SaTML 2027.</td>
+        <td class="news-body"><em>Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</em>, our test of whether machine-unlearning methods actually delete data from reinforcement-learning agents, is under review at IEEE SaTML 2027.</td>
       </tr>
       <tr>
         <td class="news-date">2026</td>

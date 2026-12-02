@@ -76,7 +76,7 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
 
   <ul class="project-groups">
     <li>
-      <strong class="group-title">Value Suppression Is Not Evidence of Deletion <span class="group-note">(first author; under review at IEEE SaTML 2027)</span></strong>
+      <strong class="group-title">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining <span class="group-note">(first author; under review at IEEE SaTML 2027)</span></strong>
       <p class="group-desc">I tested published unlearning methods for offline reinforcement-learning agents by comparing "unlearned" agents with agents retrained without the deleted data, using statistical tests and a membership-inference attack. Data removed by published "certified" methods could still be detected. Lowering the value an agent assigns to the deleted data is not the same as deleting the data, so those guarantees do not hold.</p>
     </li>
     <li>

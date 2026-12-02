@@ -36,7 +36,7 @@ description: Publications by Mohammad Jaminur Islam on online optimization, LLM 
   <h2>Under review</h2>
   <ol class="pub-list">
     <li>
-      <strong>Value Suppression Is Not Evidence of Deletion</strong><br>
+      <strong>Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</strong><br>
       Mohammad Jaminur Islam et al. · <em>IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) 2027</em>, under review
     </li>
     <li>

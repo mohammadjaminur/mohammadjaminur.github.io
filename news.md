@@ -18,7 +18,7 @@ description: Recent publications, teaching appointments, awards, and career mile
       </tr>
       <tr>
         <td class="news-date">2026</td>
-        <td class="news-body"><em>Value Suppression Is Not Evidence of Deletion</em>, our test of whether machine-unlearning methods actually delete data from reinforcement-learning agents, is under review at IEEE SaTML 2027.</td>
+        <td class="news-body"><em>Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</em>, our test of whether machine-unlearning methods actually delete data from reinforcement-learning agents, is under review at IEEE SaTML 2027.</td>
       </tr>
       <tr>
         <td class="news-date">2026</td>
