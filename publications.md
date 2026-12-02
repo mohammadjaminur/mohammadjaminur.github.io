@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Publications
-description: Publications by Mohammad Jaminur Islam on networked systems, anomaly detection, sustainable AI, machine unlearning, and blockchain security.
+description: Publications by Mohammad Jaminur Islam on online optimization, LLM inference benchmarking, machine unlearning, anomaly detection, and sustainable AI.
 ---
 
 <div class="wrap wrap-wide">
@@ -12,9 +12,14 @@ description: Publications by Mohammad Jaminur Islam on networked systems, anomal
   <h2>Featured</h2>
   <ul class="featured-list">
     <li>
-      <span class="venue-tag">ICCPS 2022 · Best Paper Nominee</span>
-      <p class="pub-title">Anomaly-based Incident Detection in Large Scale Smart Transportation Systems</p>
-      <p class="pub-note">A city-scale traffic detector that achieved about a 90% true-positive rate with a 3% false-positive rate.</p>
+      <span class="venue-tag">ACM SIGMETRICS 2024</span>
+      <p class="pub-title">Online Allocation with Replenishable Budgets: Worst Case and Beyond</p>
+      <p class="pub-note">Online optimization with worst-case guarantees, plus a learning-augmented variant that uses ML predictions when they are reliable.</p>
+    </li>
+    <li>
+      <span class="venue-tag">ACM SIGMETRICS · AI Crossroads Workshop</span>
+      <p class="pub-title">A Case Study of Environmental Footprints for Generative AI Inference: Cloud versus Edge</p>
+      <p class="pub-note">An inference benchmark of latency, power draw, and energy for six generative models, including Llama-2-7B, on cloud and edge GPUs.</p>
     </li>
     <li>
       <span class="venue-tag">NeurIPS · Climate Change AI Workshop</span>
@@ -22,26 +27,25 @@ description: Publications by Mohammad Jaminur Islam on networked systems, anomal
       <p class="pub-note">A scheduler that shifts AI workloads across time and location without placing most of the environmental burden on one region.</p>
     </li>
     <li>
-      <span class="venue-tag">ACM SIGMETRICS · AI Crossroads Workshop</span>
-      <p class="pub-title">A Case Study of Environmental Footprints for Generative AI Inference: Cloud versus Edge</p>
-      <p class="pub-note">Measurements of latency, power draw, and energy use for six generative models on cloud and edge hardware.</p>
-    </li>
-    <li>
-      <span class="venue-tag">ACM SIGMETRICS 2024</span>
-      <p class="pub-title">Online Allocation with Replenishable Budgets: Worst Case and Beyond</p>
-      <p class="pub-note">Algorithms for allocating resources whose budgets are replenished over time while future demand remains unknown.</p>
+      <span class="venue-tag">ICCPS 2022 · Best Paper Nominee</span>
+      <p class="pub-title">Anomaly-based Incident Detection in Large Scale Smart Transportation Systems</p>
+      <p class="pub-note">A city-scale traffic detector that achieved about a 90% true-positive rate with a 3% false-positive rate.</p>
     </li>
   </ul>
 
   <h2>Under review</h2>
   <ol class="pub-list">
     <li>
+      <strong>Value Suppression Is Not Evidence of Deletion</strong><br>
+      Mohammad Jaminur Islam et al. · <em>IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) 2027</em>, under review
+    </li>
+    <li>
       <strong>Balancing the Public Health Impact of Data Centers via Geographical Load Shifting</strong><br>
       Mohammad Jaminur Islam et al. · <em>IEEE Transactions on Sustainable Computing</em>, under review (submitted January 2026)
     </li>
     <li>
       <strong>PALMU: Correcting the Hidden Cost of Forgetting in Self-Training Models</strong><br>
-      Saminur Islam, Zhen Gao, Mohammad Jaminur Islam, Christopher Lynch · <em>NeurIPS 2026</em>, under review
+      Saminur Islam, Mohammad Jaminur Islam, Zhen Gao, Christopher Lynch · <em>ICLR 2027</em>, under review
     </li>
   </ol>
 

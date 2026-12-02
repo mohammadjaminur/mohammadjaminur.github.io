@@ -1,5 +1,5 @@
 title: Mohammad Jaminur Islam
-description: Research and teaching portfolio of Mohammad Jaminur Islam, a Computer Science Ph.D. student at UC Riverside.
+description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. candidate who builds recommender and ranking systems, online optimization algorithms, and LLM fine-tuning and benchmarking pipelines.
 author: Mohammad Jaminur Islam
 email: misla056@ucr.edu
 baseurl: ""
@@ -7,7 +7,6 @@ url: "https://mohammadjaminur.github.io"
 permalink: pretty
 
 scholar_url: "https://scholar.google.com/citations?user=0ZT0aVkAAAAJ&hl=en"
-cv_url: "https://drive.google.com/file/d/18CKHeC-sq4pQrYvi4UITygYFcalRQIZM/view?usp=sharing"
 github_url: "https://github.com/mohammadjaminur"
 linkedin_url: "https://www.linkedin.com/in/mohammad-jaminur-islam-684a82b2/"
 

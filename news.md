@@ -14,11 +14,19 @@ description: Recent publications, teaching appointments, awards, and career mile
     <tbody>
       <tr>
         <td class="news-date">Ongoing</td>
-        <td class="news-body">I am developing a system that combines DNS history and server fingerprints to prioritize active probes for likely C2 infrastructure.</td>
+        <td class="news-body">I am building learning-to-rank models that recommend which Internet hosts to probe first for likely malware C2 infrastructure, using DNS history and server fingerprints.</td>
       </tr>
       <tr>
         <td class="news-date">2026</td>
-        <td class="news-body">Two manuscripts are under review: one on the public-health cost of data-center load shifting and one on machine unlearning for self-training models.</td>
+        <td class="news-body"><em>Value Suppression Is Not Evidence of Deletion</em>, our test of whether machine-unlearning methods actually delete data from reinforcement-learning agents, is under review at IEEE SaTML 2027.</td>
+      </tr>
+      <tr>
+        <td class="news-date">2026</td>
+        <td class="news-body"><em>PALMU</em>, on machine unlearning for self-training models, is under review at ICLR 2027. I am the second author.</td>
+      </tr>
+      <tr>
+        <td class="news-date">2026</td>
+        <td class="news-body">Our paper on the public-health cost of data-center load shifting is under review at IEEE Transactions on Sustainable Computing.</td>
       </tr>
       <tr>
         <td class="news-date">Summer 2026</td>
@@ -34,7 +42,7 @@ description: Recent publications, teaching appointments, awards, and career mile
       </tr>
       <tr>
         <td class="news-date">2025</td>
-        <td class="news-body">Our study comparing the environmental footprint of generative-AI inference in cloud and edge settings was accepted at the SIGMETRICS AI Crossroads workshop.</td>
+        <td class="news-body">Our benchmark of latency, power, and energy for generative-AI inference in cloud and edge settings was accepted at the SIGMETRICS AI Crossroads workshop.</td>
       </tr>
       <tr>
         <td class="news-date">2025</td>
@@ -68,17 +76,17 @@ description: Recent publications, teaching appointments, awards, and career mile
     <li>
       <span class="when">2022 – Present</span>
       <p class="what">Ph.D. · UC Riverside</p>
-      <p class="detail">Research on network measurement and security with Dr.&nbsp;Michalis Faloutsos, following an earlier responsible-AI collaboration with Dr.&nbsp;Shaolei Ren. See <a href="{{ '/teaching/' | relative_url }}">Teaching</a> for course appointments.</p>
+      <p class="detail">Learning-to-rank systems for finding malware C2 servers with Dr.&nbsp;Michalis Faloutsos; online optimization, forecasting, and LLM inference benchmarking with Dr.&nbsp;Shaolei Ren; machine unlearning and LLM fine-tuning. See <a href="{{ '/teaching/' | relative_url }}">Teaching</a> for course appointments.</p>
     </li>
     <li>
       <span class="when">2019 – 2021</span>
       <p class="what">M.S. · Western Michigan University</p>
-      <p class="detail">Worked with Dr.&nbsp;Shameek Bhattacharjee on attack and anomaly detection for cyber-physical systems.</p>
+      <p class="detail">Built anomaly detectors and data-poisoning attacks for transportation and smart-grid data with Dr.&nbsp;Shameek Bhattacharjee.</p>
     </li>
     <li>
       <span class="when">2016 – 2019</span>
       <p class="what">Software Engineer · Reve Systems</p>
-      <p class="detail">Built automation software for inventory and electronic billing systems.</p>
+      <p class="detail">Backend engineer: Java/Spring services and REST APIs for inventory and electronic billing, and a C/C++ packet decoder for VoIP traffic.</p>
     </li>
     <li>
       <span class="when">2011 – 2016</span>
