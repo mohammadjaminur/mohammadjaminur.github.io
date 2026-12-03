@@ -53,7 +53,7 @@ description: Publications by Mohammad Jaminur Islam on online optimization, LLM 
   <ol class="pub-list">
     <li>
       <strong>A Case Study of Environmental Footprints for Generative AI Inference: Cloud versus Edge</strong><br>
-      Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS Performance Evaluation Review</em> (AI Crossroads), 2025
+      Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS Performance Evaluation Review</em> (AI Crossroads), 2025 · <a href="https://doi.org/10.1145/3764944.3764950" target="_blank" rel="noopener noreferrer">DOI</a>
     </li>
     <li>
       <strong>Poisoning Attacks against Quantile L1 Regression in CPS Anomaly Detection Frameworks</strong><br>
@@ -65,11 +65,11 @@ description: Publications by Mohammad Jaminur Islam on online optimization, LLM 
     </li>
     <li>
       <strong>Online Allocation with Replenishable Budgets: Worst Case and Beyond</strong><br>
-      Jianyi Yang, Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS / POMACS</em>, 2024
+      Jianyi Yang, Pengfei Li, Mohammad Jaminur Islam, Shaolei Ren · <em>ACM SIGMETRICS / POMACS</em>, 2024 · <a href="https://doi.org/10.1145/3639030" target="_blank" rel="noopener noreferrer">DOI</a>
     </li>
     <li>
       <strong>Equity-Aware Spatial-Temporal Workload Shifting for Sustainable AI Data Centers</strong><br>
-      Mohammad Jaminur Islam, Shaolei Ren · <em>NeurIPS Climate Change AI Workshop</em>, 2024
+      Mohammad Jaminur Islam, Shaolei Ren · <em>NeurIPS Climate Change AI Workshop</em>, 2024 · <a href="https://www.climatechange.ai/papers/neurips2024/33" target="_blank" rel="noopener noreferrer">Paper</a>
     </li>
     <li>
       <strong>Scalable Pythagorean Mean-based Incident Detection in Smart Transportation Systems</strong><br>
