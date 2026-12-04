@@ -16,10 +16,6 @@ description: Mohammad Jaminur Islam's background as an AI/ML engineer, with expe
         <div><dt>Degree</dt><dd>Ph.D. in Computer Science, UC Riverside (June 2027)</dd></div>
         <div><dt>Industry</dt><dd>3 years as a backend software engineer</dd></div>
       </dl>
-      <p class="facts-links">
-        <a class="btn btn-primary btn-sm" href="{{ '/Mohammad_Jaminur_Islam_Resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
-        <a class="btn btn-sm" href="mailto:{{ site.email }}">Email</a>
-      </p>
     </aside>
 
     <div class="about-main">
