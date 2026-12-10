@@ -165,7 +165,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
 
   <section class="direction" id="other">
     <h2>Other ML projects</h2>
-    <p class="direction-intro">Course and independent projects in LLM fine-tuning, reinforcement learning, and information retrieval.</p>
+    <p class="direction-intro">Academic projects in LLM fine-tuning and reinforcement learning.</p>
 
     <article class="project">
       <div class="project-top">
@@ -193,22 +193,6 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
       </dl>
       <div class="project-foot">
         <a class="btn btn-sm" href="https://github.com/mohammadjaminur/carracing-ppo-td3" target="_blank" rel="noopener noreferrer">Code</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="project-top">
-        <h3 class="project-title">Search engine with BM25 and TF-IDF ranking</h3>
-        <span class="project-badge">Course project</span>
-      </div>
-      <p class="project-summary">A search engine built from scratch over the CISI library-science test collection.</p>
-      <dl class="project-facts">
-        <div><dt>Approach</dt><dd>Tokenizer, inverted index, and three ranking models (BM25, TF-IDF matching score, and TF-IDF cosine similarity), served through a Flask web UI.</dd></div>
-        <div><dt>Result</dt><dd class="project-result">Built-in evaluation of precision and recall against 112 benchmark queries with human relevance judgments.</dd></div>
-        <div><dt>Stack</dt><dd><ul class="stack"><li>Python</li><li>Flask</li><li>NLTK</li><li>pandas</li><li>scikit-learn</li></ul></dd></div>
-      </dl>
-      <div class="project-foot">
-        <a class="btn btn-sm" href="https://github.com/mohammadjaminur/InformationRetrieval" target="_blank" rel="noopener noreferrer">Code</a>
       </div>
     </article>
   </section>

@@ -17,70 +17,30 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
 
   <h2>About me</h2>
   <div class="bio">
-    <p>I'm a Ph.D. candidate in Computer Science at UC Riverside, working on the <a href="{{ '/research/' | relative_url }}">security of autonomous and adaptive AI systems</a>. I'm fortunate to be advised by Dr.&nbsp;Michalis Faloutsos, Dr.&nbsp;Zhaowei Tan, and Dr.&nbsp;Shaolei Ren.</p>
-    <p>My path here ran through a few places, each with new people and new problems. I studied Computer Science and Engineering at BUET, then spent three years as a backend software engineer at Reve Systems. I went on to Western Michigan University, where I was fortunate to work with Dr.&nbsp;Shameek Bhattacharjee during my M.S. In 2022 I joined Dr.&nbsp;Ren's lab at UC Riverside, began my Ph.D. there, and received the Dean's Distinguished Fellowship.</p>
+    <p>I'm a Ph.D. candidate in Computer Science at UC Riverside, graduating in June 2027. I'm fortunate to be advised by Dr.&nbsp;Michalis Faloutsos, Dr.&nbsp;Zhaowei Tan, and Dr.&nbsp;Shaolei Ren. My <a href="{{ '/research/' | relative_url }}">research</a> asks how adversarial influence spreads through the decisions and learning of AI systems, and how to limit it and recover from it.</p>
+    <p>With Dr.&nbsp;Faloutsos and Dr.&nbsp;Tan, I work on discovering malware command-and-control infrastructure, including BotPrint, which learns where to scan first. With Dr.&nbsp;Ren, I have worked on online optimization for AI data centers and on the energy cost of generative AI, with publications at ACM SIGMETRICS and a NeurIPS workshop. I also study whether machine unlearning really removes data.</p>
+    <p>My path here ran through three places before Riverside. I earned my B.Sc. in Computer Science and Engineering from BUET, then spent three years as a backend software engineer at Reve Systems, building inventory and billing services and a decoder for VoIP traffic. During my M.S. at Western Michigan University, I was fortunate to work with Dr.&nbsp;Shameek Bhattacharjee on anomaly detection and data poisoning for transportation and smart-grid systems, work that earned a Best Paper nomination at ICCPS 2022.</p>
+    <p>Alongside research, I have been a teaching assistant for six courses at UC Riverside, given guest lectures, and coached student startup teams. I'm a recipient of the Dean's Distinguished Fellowship.</p>
+    <p><strong>Current interests:</strong> adversarial machine learning, machine unlearning, reinforcement learning, online optimization, security measurement, and trustworthy AI agents.</p>
   </div>
 
-  <h2>Timeline</h2>
-
-  <h3 class="tl-year">2026</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Dec</span><p><em>Value Suppression Is Not Evidence of Deletion</em> is now on <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a>.</p></li>
-    <li><span class="tl-when">Nov</span><p>Passed my dissertation proposal defense.</p></li>
-    <li><span class="tl-when">Nov</span><p>Submitted <em>From Seeds to Leads</em>, on finding C2 servers through DNS expansion, to <strong>PAM 2027</strong>.</p></li>
-    <li><span class="tl-when">Fall</span><p>Coached 15 student startup teams (75 students) in CS 175, Entrepreneurship in Computing.</p></li>
-    <li><span class="tl-when">Sep</span><p>Submitted two machine-unlearning papers: <em>Value Suppression Is Not Evidence of Deletion</em> to <strong>IEEE SaTML 2027</strong> and <em>PALMU</em> to <strong>ICLR 2027</strong>.</p></li>
-    <li><span class="tl-when">Summer</span><p>Gave guest lectures on deep neural networks and generative models.</p></li>
-    <li><span class="tl-when">Jan</span><p>Submitted <em>HealthLS</em>, on the public-health impact of data centers, to <strong>IEEE Transactions on Sustainable Computing</strong>.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2025</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Sep</span><p>Passed my written and oral qualifying exams.</p></li>
-    <li><span class="tl-when">Aug</span><p>Cloud-versus-edge benchmark of generative-AI inference published in <strong>ACM SIGMETRICS Performance Evaluation Review</strong>.</p></li>
-    <li><span class="tl-when">Jun</span><p>Poisoning attacks on quantile-regression detectors published at <strong>ACM IWSPA</strong>.</p></li>
-    <li><span class="tl-when">May</span><p>Survey on securing blockchain systems published in <strong>Future Internet</strong>.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2024</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Dec</span><p>Equity-aware workload shifting for AI data centers at the <strong>NeurIPS</strong> Climate Change AI workshop.</p></li>
-    <li><span class="tl-when">May</span><p>Journal paper on city-scale incident detection published in <strong>ACM Transactions on Cyber-Physical Systems</strong>.</p></li>
-    <li><span class="tl-when">Feb</span><p><em>Online Allocation with Replenishable Budgets</em> published at <strong>ACM SIGMETRICS</strong>.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2023</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Apr</span><p>Survey on blockchain consensus algorithms accepted at <strong>IEEE Access</strong>.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2022</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Sep</span><p>Started my Ph.D. at UC Riverside.</p></li>
-    <li><span class="tl-when">Jul</span><p>Joined Dr.&nbsp;Shaolei Ren's lab at UC Riverside.</p></li>
-    <li><span class="tl-when">Jun</span><p>City-scale incident detection published at <strong>ICCPS</strong>, where it was a <strong>Best Paper Nominee</strong>.</p></li>
-    <li><span class="tl-when">May</span><p>Smart-grid attack detection under data poisoning published at <strong>ACM CPSS</strong>.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2021</h3>
-  <ul class="tl">
-    <li><span class="tl-when"></span><p>Completed my M.S. at Western Michigan University and continued there as a Ph.D. student until June 2022.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2019</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Aug</span><p>Joined Western Michigan University for my M.S.</p></li>
-    <li><span class="tl-when">Jul</span><p>Wrapped up three years at Reve Systems.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2016</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Aug</span><p>Joined Reve Systems as a software engineer.</p></li>
-    <li><span class="tl-when">Mar</span><p>Graduated from BUET with a B.Sc. in Computer Science and Engineering.</p></li>
-  </ul>
-
-  <h3 class="tl-year">2015</h3>
-  <ul class="tl">
-    <li><span class="tl-when">Dec</span><p>Presented my undergraduate thesis poster at BUET: placed 9th of 60 groups (Best Undergraduate Thesis Award).</p></li>
+  <h2>News</h2>
+  <ul class="news">
+    <li><span class="news-when">Dec 2026</span><p><em>Value Suppression Is Not Evidence of Deletion</em> is now on <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a>.</p></li>
+    <li><span class="news-when">Nov 2026</span><p>Passed my dissertation proposal defense, and submitted <em>From Seeds to Leads</em> (C2 discovery through DNS expansion) to <strong>PAM 2027</strong>.</p></li>
+    <li><span class="news-when">Sep 2026</span><p>Submitted two machine-unlearning papers: <em>Value Suppression</em> to <strong>IEEE SaTML 2027</strong> and <em>PALMU</em> to <strong>ICLR 2027</strong>.</p></li>
+    <li><span class="news-when">Fall 2026</span><p>Coached 15 student startup teams (75 students) in CS 175, Entrepreneurship in Computing.</p></li>
+    <li><span class="news-when">Jan 2026</span><p>Submitted <em>HealthLS</em>, on the public-health impact of data centers, to <strong>IEEE Transactions on Sustainable Computing</strong>.</p></li>
+    <li><span class="news-when">Sep 2025</span><p>Passed my written and oral qualifying exams.</p></li>
+    <li><span class="news-when">May 2025</span><p>Three publications through August: <strong>ACM SIGMETRICS PER</strong> (generative-AI inference), <strong>ACM IWSPA</strong> (poisoning attacks), and <strong>Future Internet</strong> (blockchain security).</p></li>
+    <li><span class="news-when">Dec 2024</span><p>Presented equity-aware workload shifting at the <strong>NeurIPS</strong> Climate Change AI workshop.</p></li>
+    <li><span class="news-when">Feb 2024</span><p>Published online allocation work at <strong>ACM SIGMETRICS</strong>, then incident detection in <strong>ACM Transactions on Cyber-Physical Systems</strong> (May).</p></li>
+    <li><span class="news-when">Apr 2023</span><p>Blockchain consensus survey accepted at <strong>IEEE Access</strong>.</p></li>
+    <li><span class="news-when">Jul 2022</span><p>Joined Dr.&nbsp;Ren's lab, and started my Ph.D. at UC Riverside in September.</p></li>
+    <li><span class="news-when">May 2022</span><p>Published at <strong>ACM CPSS</strong>, then at <strong>ICCPS</strong> (June) as a <strong>Best Paper Nominee</strong>.</p></li>
+    <li><span class="news-when">2021</span><p>Completed my M.S. at Western Michigan University and continued there as a Ph.D. student until June 2022.</p></li>
+    <li><span class="news-when">Aug 2019</span><p>Left Reve Systems (July) and joined Western Michigan University.</p></li>
+    <li><span class="news-when">Aug 2016</span><p>Graduated from BUET (March) and joined Reve Systems.</p></li>
+    <li><span class="news-when">Dec 2015</span><p>Undergraduate thesis poster placed 9th of 60 groups (Best Undergraduate Thesis Award).</p></li>
   </ul>
 </div>
