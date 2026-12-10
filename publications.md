@@ -14,7 +14,7 @@ description: Publications by Mohammad Jaminur Islam on machine unlearning, onlin
     <li>
       <p class="paper-title">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</p>
       <p class="paper-authors"><b class="me">Mohammad Jaminur Islam</b>, Saminur Islam</p>
-      <p class="paper-venue"><em>IEEE SaTML 2027</em> (Secure and Trustworthy Machine Learning)</p>
+      <p class="paper-venue"><em>IEEE SaTML 2027</em> (Secure and Trustworthy Machine Learning) · <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a></p>
     </li>
     <li>
       <p class="paper-title">PALMU: Correcting the Hidden Cost of Forgetting in Self-Training Models</p>
