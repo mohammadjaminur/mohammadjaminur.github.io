@@ -4,8 +4,7 @@ title: Publications
 description: Publications by Mohammad Jaminur Islam on machine unlearning, online optimization, LLM inference benchmarking, threat hunting, and anomaly detection.
 ---
 
-<div class="wrap wrap-wide">
-  <p class="kicker">Publications</p>
+<div class="wrap">
   <h1>Publications</h1>
   <p class="lede">Papers on machine unlearning, online optimization, LLM inference, threat hunting and anomaly detection.</p>
 

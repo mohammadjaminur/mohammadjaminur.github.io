@@ -4,9 +4,8 @@ title: Teaching
 description: Mohammad Jaminur Islam's teaching at UC Riverside: discussion sections, labs, guest lectures, and startup team coaching.
 ---
 
-<div class="wrap wrap-wide">
-  <p class="kicker">Teaching</p>
-  <h1>Teaching experience</h1>
+<div class="wrap">
+  <h1>Teaching</h1>
   <p class="lede">Teaching assistant for 6 courses over 11 terms at UC Riverside (2022–2026), including guest lectures on deep neural networks and generative models.</p>
 
   <h2>Course highlights</h2>

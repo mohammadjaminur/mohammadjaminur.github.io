@@ -2,16 +2,17 @@
 layout: default
 title: Home
 layout_class: home
-description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. candidate researching the security of autonomous and adaptive AI systems, machine unlearning, online optimization, and security and AI measurement.
+description: Mohammad Jaminur Islam is a Ph.D. candidate at UC Riverside researching the security of autonomous and adaptive AI systems, machine unlearning, online optimization, and security and AI measurement.
 ---
 
-<div class="wrap wrap-wide">
+<div class="wrap">
   <section class="intro">
-    <img class="intro-photo" src="{{ '/photo.jpg' | relative_url }}" alt="Portrait of Mohammad Jaminur Islam" width="180" height="180">
+    <img class="intro-photo" src="{{ '/photo.jpg' | relative_url }}" alt="Portrait of Mohammad Jaminur Islam" width="150" height="150">
     <div>
       <h1 class="profile-name">Mohammad Jaminur Islam</h1>
-      <p class="profile-role">AI/ML Engineer · Ph.D. Candidate in Computer Science, UC Riverside</p>
-      <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Looking for <strong>AI/ML Engineer</strong> roles starting Summer 2027. Also open to <strong>Applied Scientist</strong> and research roles, including postdoctoral positions.</span></p>
+      <p class="profile-role">Ph.D. Candidate in Computer Science, UC Riverside</p>
+      <p class="profile-focus">Security of autonomous and adaptive AI systems</p>
+      <p class="profile-seeking">Seeking <strong>AI/ML engineering</strong>, <strong>industry research</strong>, and <strong>academic research</strong> positions starting Summer 2027.</p>
     </div>
   </section>
 
@@ -19,7 +20,7 @@ description: Mohammad Jaminur Islam is an AI/ML engineer and UC Riverside Ph.D. 
   <div class="bio">
     <p>I'm a Ph.D. candidate in Computer Science at UC Riverside, graduating in June 2027. I'm fortunate to be advised by Dr.&nbsp;Michalis Faloutsos, Dr.&nbsp;Zhaowei Tan, and Dr.&nbsp;Shaolei Ren. My <a href="{{ '/research/' | relative_url }}">research</a> asks how adversarial influence spreads through the decisions and learning of AI systems, and how to limit it and recover from it.</p>
     <p>With Dr.&nbsp;Faloutsos and Dr.&nbsp;Tan, I work on discovering malware command-and-control infrastructure, including BotPrint, which learns where to scan first. With Dr.&nbsp;Ren, I have worked on online optimization for AI data centers and on the energy cost of generative AI, with publications at ACM SIGMETRICS and a NeurIPS workshop. I also study whether machine unlearning really removes data.</p>
-    <p>My path here ran through three places before Riverside. I earned my B.Sc. in Computer Science and Engineering from BUET, then spent three years as a backend software engineer at Reve Systems, building inventory and billing services and a decoder for VoIP traffic. During my M.S. at Western Michigan University, I was fortunate to work with Dr.&nbsp;Shameek Bhattacharjee on anomaly detection and data poisoning for transportation and smart-grid systems, work that earned a Best Paper nomination at ICCPS 2022.</p>
+    <p>I earned my B.Sc. in Computer Science and Engineering from BUET, then spent three years as a backend software engineer at Reve Systems, building inventory and billing services and a decoder for VoIP traffic. During my M.S. at Western Michigan University, I was fortunate to work with Dr.&nbsp;Shameek Bhattacharjee on anomaly detection and data poisoning for transportation and smart-grid systems, work that earned a Best Paper nomination at ICCPS 2022.</p>
     <p>Alongside research, I have been a teaching assistant for six courses at UC Riverside, given guest lectures, and coached student startup teams. I'm a recipient of the Dean's Distinguished Fellowship.</p>
     <p><strong>Current interests:</strong> adversarial machine learning, machine unlearning, reinforcement learning, online optimization, security measurement, and trustworthy AI agents.</p>
   </div>
