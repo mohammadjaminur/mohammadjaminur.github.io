@@ -12,6 +12,12 @@ description: Mohammad Jaminur Islam's teaching appointments, discussion sections
   <h2>Course highlights</h2>
 
   <div class="course-block">
+    <h3><span class="course-code">CS 175</span> — Entrepreneurship in Computing</h3>
+    <p class="meta">Fall 2026 · 15 student startup teams</p>
+    <p>I coached 15 teams, each building a different product, from idea and elevator pitch through MVP design, financial projections and go-to-market strategy, and I sat on the investor panel for their final pitches.</p>
+  </div>
+
+  <div class="course-block">
     <h3><span class="course-code">CS 170</span> — Introduction to Artificial Intelligence</h3>
     <p class="meta">Discussion sections · 7 terms, Fall 2022 – Summer 2026</p>
     <p>Across seven terms, I led discussions spanning search algorithms and optimization (including A* and simulated annealing), adversarial games, constraint satisfaction, Markov decision processes, reinforcement learning, and probabilistic reasoning. The Summer 2026 course focused entirely on reinforcement learning, and I also gave a guest lecture on deep neural networks during that term.</p>
@@ -25,6 +31,12 @@ description: Mohammad Jaminur Islam's teaching appointments, discussion sections
 
   <h2>Appointments</h2>
   <ul class="term-list">
+    <li>
+      <p class="term">Fall 2026</p>
+      <ul>
+        <li><span class="course-code">CS 175</span> — Entrepreneurship in Computing</li>
+      </ul>
+    </li>
     <li>
       <p class="term">Summer 2026</p>
       <ul>
