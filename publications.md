@@ -7,7 +7,7 @@ description: Publications by Mohammad Jaminur Islam on machine unlearning, onlin
 <div class="wrap wrap-wide">
   <p class="kicker">Publications</p>
   <h1>Publications</h1>
-  <p class="lede">Machine unlearning, online optimization, LLM inference, threat hunting and anomaly detection. Citation counts are on <a href="{{ site.scholar_url }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
+  <p class="lede">Papers on machine unlearning, online optimization, LLM inference, threat hunting and anomaly detection.</p>
 
   <h2>Under review</h2>
   <ul class="paper-list">
