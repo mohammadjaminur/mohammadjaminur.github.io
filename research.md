@@ -23,8 +23,9 @@ description: ML projects by Mohammad Jaminur Islam, covering recommender and lea
   <article class="project">
     <div class="project-top">
       <h3 class="project-title">Recommender system for threat hunting</h3>
-      <span class="project-badge">Ph.D. research · Ongoing</span>
+      <span class="project-badge">PAM 2027 · Under review</span>
     </div>
+    <p class="project-paper">From Seeds to Leads: Identifying C2 Servers through DNS Expansion</p>
     <p class="project-summary">Recommends which Internet hosts to probe first when hunting malware command-and-control (C2) servers.</p>
     <dl class="project-facts">
       <div><dt>Approach</dt><dd>Led two systems, BotPrint and DNSMiner, that train learning-to-rank and gradient-boosted models on years of active and passive DNS records, server fingerprints, and public threat reports. Each recommendation records which signals made the host suspicious.</dd></div>

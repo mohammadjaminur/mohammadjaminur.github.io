@@ -853,3 +853,36 @@ h2[id] { scroll-margin-top: 5rem; }
   .intro { grid-template-columns: 1fr; gap: 1rem; }
   .intro-photo { width: 120px; height: 120px; }
 }
+
+/* Publications */
+
+.paper-list {
+  list-style: none;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+.paper-list > li { margin: 0 0 1.15rem; }
+.paper-list p { margin: 0; }
+.paper-title {
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.paper-authors,
+.paper-venue {
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+.paper-authors .me { color: var(--ink); font-weight: 700; }
+.paper-note {
+  margin-top: 0.2rem !important;
+  font-size: 0.94rem;
+  color: var(--muted);
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--accent-soft);
+}
+.paper-year {
+  margin: 1.5rem 0 0.6rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
