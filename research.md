@@ -18,7 +18,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
         <p class="ol-meta"><span class="ol-links"><a href="https://github.com/mohammadjaminur/ICCPS22" target="_blank" rel="noopener noreferrer">Code</a> · <a href="https://doi.org/10.1109/ICCPS54341.2022.00026" target="_blank" rel="noopener noreferrer">Paper</a> · <a href="https://doi.org/10.1145/3603381" target="_blank" rel="noopener noreferrer">Journal version</a></span><span class="ol-tools">Python · pandas · SciPy · NetworkX</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">Poisoning attacks on quantile-L1 regression detectors</span><span class="ol-venue">ACM IWSPA 2025 · First author</span></p>
+        <p class="ol-head"><span class="ol-title">Poisoning attacks on quantile-L1 regression detectors</span><span class="ol-venue">ACM IWSPA 2025</span></p>
         <p class="ol-desc">Optimization-based attacks that shift a detector's thresholds through small, hard-to-notice changes to its training data, plus defenses that restore detection accuracy.</p>
         <p class="ol-meta"><span class="ol-links"><a href="https://github.com/mohammadjaminur/quantile-poison-iwspa25" target="_blank" rel="noopener noreferrer">Code</a> · <a href="https://doi.org/10.1145/3716815.3729009" target="_blank" rel="noopener noreferrer">Paper</a></span><span class="ol-tools">Python · scikit-learn · SciPy</span></p>
       </li>
@@ -36,12 +36,12 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
     <h3 class="subhead" id="unlearning">Machine unlearning</h3>
     <ul class="oneliners">
       <li>
-        <p class="ol-head"><span class="ol-title">Testing whether machine unlearning really deletes data</span><span class="ol-venue">IEEE SaTML 2027 · Under review · First author</span></p>
+        <p class="ol-head"><span class="ol-title">Testing whether machine unlearning really deletes data</span><span class="ol-venue">IEEE SaTML 2027 · Under review</span></p>
         <p class="ol-desc">Audits unlearning methods for offline-RL agents against retraining without the deleted data. Refitting without the data raised the estimated value in 127 of 352 deletion experiments, and a published method <strong>closed only 8–19% of the gap</strong> in the agent's actions: lower value is not evidence of deletion.</p>
         <p class="ol-meta"><span class="ol-links"><a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a></span><span class="ol-tools">Python · PyTorch · d3rlpy</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">PALMU: correcting the hidden cost of forgetting</span><span class="ol-venue">ICLR 2027 · Under review · Second author</span></p>
+        <p class="ol-head"><span class="ol-title">PALMU: correcting the hidden cost of forgetting</span><span class="ol-venue">ICLR 2027 · Under review</span></p>
         <p class="ol-desc">Removing data from a self-training model, which learns from labels it generates itself, can quietly reduce its accuracy elsewhere. PALMU measures that loss and corrects it.</p>
         <p class="ol-meta"><span class="ol-tools">Python · Hugging Face Transformers · SciPy · scikit-learn</span></p>
       </li>
@@ -54,7 +54,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
         <p class="ol-meta"><span class="ol-links"><a href="https://github.com/mohammadjaminur/replenish-opt" target="_blank" rel="noopener noreferrer">Code</a> · <a href="https://doi.org/10.1145/3639030" target="_blank" rel="noopener noreferrer">Paper</a></span><span class="ol-tools">Python · PyTorch · CVXPY · SciPy</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">HealthLS: health-aware workload scheduling</span><span class="ol-venue">IEEE TSUSC · Under review · First author</span></p>
+        <p class="ol-head"><span class="ol-title">HealthLS: health-aware workload scheduling</span><span class="ol-venue">IEEE TSUSC · Under review</span></p>
         <p class="ol-desc">GRU forecasts of demand, electricity price, water use, and carbon intensity drive a convex model-predictive-control scheduler: <strong>43% lower worst regional health cost</strong> than no shifting, close to a scheduler that knows the future.</p>
         <p class="ol-meta"><span class="ol-links"><a href="https://github.com/mohammadjaminur/greenload-forecast" target="_blank" rel="noopener noreferrer">Code</a></span><span class="ol-tools">Python · PyTorch · CVXPY · pandas</span></p>
       </li>
@@ -72,12 +72,12 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
     <ul class="oneliners">
       <li>
         <p class="ol-head"><span class="ol-title">BotPrint: recommending where to scan for C2 servers</span><span class="ol-venue">Ph.D. research</span></p>
-        <p class="ol-desc">Learning-to-rank and gradient-boosted models trained on historical command-and-control (C2) reports decide which networks, subnets, and ports to probe first. In six live scans with identical budgets: <strong>45 confirmed Mirai and Gafgyt C2 servers versus 5</strong> for frequency-based selection.</p>
+        <p class="ol-desc">An adaptive search policy that uses recency, persistence, and network features from 241K+ command-and-control (C2) reports to decide which networks, subnets, and ports to probe first, <strong>reducing the probing space by 3–4 orders of magnitude at over 90% recall</strong>.</p>
         <p class="ol-meta"><span class="ol-links ol-private">Code private</span><span class="ol-tools">Python · LightGBM · XGBoost · scikit-learn · DuckDB</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">DNS expansion for discovering C2 servers</span><span class="ol-venue">PAM 2027 · Under review · First author</span></p>
-        <p class="ol-desc">Uses domain-to-address relationships to find previously unreported C2 candidates: <strong>the top 20% of its ranking held 85% of the candidates later reported as C2</strong> within 90 days.</p>
+        <p class="ol-head"><span class="ol-title">DNS expansion for discovering C2 servers</span><span class="ol-venue">PAM 2027 · Under review</span></p>
+        <p class="ol-desc">A DNS-expansion and learning-to-rank pipeline that uses network-neighborhood features to find previously unreported C2 servers: <strong>the top 20% of candidates captured 92.5% of 40 new C2 reports</strong> over four weeks.</p>
       </li>
       <li>
         <p class="ol-head"><span class="ol-title">LLM and generative-AI inference benchmark</span><span class="ol-venue">ACM SIGMETRICS PER 2025</span></p>
