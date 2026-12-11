@@ -32,7 +32,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
 
   <section class="direction" id="trustworthy">
     <h2>Trustworthy and responsible AI</h2>
-    <p class="direction-intro">AI systems must often decide before the future is known, and a learning algorithm must actually achieve what it claims. I study whether machine unlearning really removes data, and I build online algorithms that decide where and when AI data centers run their workloads, reducing the cost and environmental and public-health impact of data-center operation.</p>
+    <p class="direction-intro">AI systems must often decide before the future is known, and a learning algorithm must actually achieve what it claims. I study whether machine unlearning really removes data, and I build online allocation and scheduling methods that revise decisions as new information arrives.</p>
     <h3 class="subhead" id="unlearning">Machine unlearning</h3>
     <ul class="oneliners">
       <li>
@@ -46,7 +46,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
         <p class="ol-meta"><span class="ol-tools">Python · Hugging Face Transformers · SciPy · scikit-learn</span></p>
       </li>
     </ul>
-    <h3 class="subhead" id="optimization">Online workload allocation for AI data centers</h3>
+    <h3 class="subhead" id="optimization">Online optimization for AI data centers</h3>
     <ul class="oneliners">
       <li>
         <p class="ol-head"><span class="ol-title">Online allocation with replenishable budgets</span><span class="ol-venue">ACM SIGMETRICS 2024</span></p>
