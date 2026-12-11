@@ -1033,3 +1033,9 @@ h2[id] { scroll-margin-top: 5rem; }
 .ol-head { display: block; }
 .ol-title { display: block; }
 .ol-venue { display: block; margin-top: 0.1rem; }
+
+/* Home: research summary */
+.home-research > li { margin: 0 0 1.1rem; }
+.home-research .ol-desc { color: var(--ink); font-size: 1rem; }
+.home-research .ol-title a { color: var(--ink); text-decoration: none; }
+.home-research .ol-title a:hover { color: var(--accent); text-decoration: underline; }
