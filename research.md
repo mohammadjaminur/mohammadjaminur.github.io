@@ -36,12 +36,12 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
     <h3 class="subhead" id="unlearning">Machine unlearning</h3>
     <ul class="oneliners">
       <li>
-        <p class="ol-head"><span class="ol-title">Testing whether machine unlearning really deletes data</span><span class="ol-venue">IEEE SaTML 2027 · Under review</span></p>
+        <p class="ol-head"><span class="ol-title">Testing whether machine unlearning really deletes data</span><span class="ol-venue">IEEE SaTML 2027 · Accepted</span></p>
         <p class="ol-desc">Audits unlearning methods for offline-RL agents against retraining without the deleted data. Refitting without the data raised the estimated value in 127 of 352 deletion experiments, and a published method <strong>closed only 8–19% of the gap</strong> in the agent's actions: lower value is not evidence of deletion.</p>
         <p class="ol-meta"><span class="ol-links"><a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a></span><span class="ol-tools">Python · PyTorch · d3rlpy</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">PALMU: correcting the hidden cost of forgetting</span><span class="ol-venue">ICLR 2027 · Under review</span></p>
+        <p class="ol-head"><span class="ol-title">PALMU: correcting the hidden cost of forgetting</span><span class="ol-venue">ICLR 2027 · Accepted</span></p>
         <p class="ol-desc">Removing data from a self-training model, which learns from labels it generates itself, can quietly reduce its accuracy elsewhere. PALMU measures that loss and corrects it.</p>
         <p class="ol-meta"><span class="ol-tools">Python · Hugging Face Transformers · SciPy · scikit-learn</span></p>
       </li>
@@ -76,7 +76,7 @@ description: Research by Mohammad Jaminur Islam on the security of autonomous an
         <p class="ol-meta"><span class="ol-links ol-private">Code private</span><span class="ol-tools">Python · LightGBM · XGBoost · scikit-learn · DuckDB</span></p>
       </li>
       <li>
-        <p class="ol-head"><span class="ol-title">DNS expansion for discovering C2 servers</span><span class="ol-venue">PAM 2027 · Under review</span></p>
+        <p class="ol-head"><span class="ol-title">DNS expansion for discovering C2 servers</span><span class="ol-venue">Under revision</span></p>
         <p class="ol-desc">A DNS-expansion and learning-to-rank pipeline that uses network-neighborhood features to find previously unreported C2 servers: <strong>the top 20% of candidates captured 92.5% of 40 new C2 reports</strong> over four weeks.</p>
       </li>
       <li>

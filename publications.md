@@ -8,22 +8,12 @@ description: Publications by Mohammad Jaminur Islam on machine unlearning, onlin
   <h1>Publications</h1>
   <p class="lede">Papers on machine unlearning, online optimization, LLM inference, threat hunting and anomaly detection.</p>
 
-  <h2>Under review</h2>
+  <h2>Under review and revision</h2>
   <ul class="paper-list">
-    <li>
-      <p class="paper-title">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</p>
-      <p class="paper-authors"><b class="me">Mohammad Jaminur Islam</b>, Saminur Islam</p>
-      <p class="paper-venue"><em>IEEE SaTML 2027</em> (Secure and Trustworthy Machine Learning) · <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a></p>
-    </li>
-    <li>
-      <p class="paper-title">PALMU: Correcting the Hidden Cost of Forgetting in Self-Training Models</p>
-      <p class="paper-authors">Saminur Islam, <b class="me">Mohammad Jaminur Islam</b>, Zhen Gao, Christopher Lynch</p>
-      <p class="paper-venue"><em>ICLR 2027</em></p>
-    </li>
     <li>
       <p class="paper-title">From Seeds to Leads: Identifying C2 Servers through DNS Expansion</p>
       <p class="paper-authors"><b class="me">Mohammad Jaminur Islam</b>, S. M. Maksudul Alam, Zhaowei Tan, Michalis Faloutsos</p>
-      <p class="paper-venue"><em>PAM 2027</em> (Passive and Active Measurement Conference)</p>
+      <p class="paper-venue">Under revision</p>
     </li>
     <li>
       <p class="paper-title">Balancing the Public Health Impact of Data Centers via Geographical Load Shifting</p>
@@ -33,6 +23,20 @@ description: Publications by Mohammad Jaminur Islam on machine unlearning, onlin
   </ul>
 
   <h2>Published</h2>
+
+  <h3 class="paper-year">2026</h3>
+  <ul class="paper-list">
+    <li>
+      <p class="paper-title">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</p>
+      <p class="paper-authors"><b class="me">Mohammad Jaminur Islam</b>, Saminur Islam</p>
+      <p class="paper-venue"><em>IEEE SaTML 2027</em> (Secure and Trustworthy Machine Learning) · Accepted · <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a></p>
+    </li>
+    <li>
+      <p class="paper-title">PALMU: Correcting the Hidden Cost of Forgetting in Self-Training Models</p>
+      <p class="paper-authors">Saminur Islam, <b class="me">Mohammad Jaminur Islam</b>, Zhen Gao, Christopher Lynch</p>
+      <p class="paper-venue"><em>ICLR 2027</em> · Accepted</p>
+    </li>
+  </ul>
 
   <h3 class="paper-year">2025</h3>
   <ul class="paper-list">

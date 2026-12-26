@@ -27,8 +27,9 @@ description: Mohammad Jaminur Islam is a Ph.D. candidate at UC Riverside researc
 
   <h2>News</h2>
   <ul class="news">
+    <li><span class="news-when">Dec 2026</span><p><em>Value Suppression</em> accepted at <strong>IEEE SaTML 2027</strong>, and <em>PALMU</em> accepted at <strong>ICLR 2027</strong>.</p></li>
     <li><span class="news-when">Dec 2026</span><p><em>Value Suppression Is Not Evidence of Deletion</em> is now on <a href="https://arxiv.org/abs/2612.11626" target="_blank" rel="noopener noreferrer">arXiv</a>.</p></li>
-    <li><span class="news-when">Nov 2026</span><p>Passed my dissertation proposal defense, and submitted <em>From Seeds to Leads</em> (C2 discovery through DNS expansion) to <strong>PAM 2027</strong>.</p></li>
+    <li><span class="news-when">Nov 2026</span><p>Passed my dissertation proposal defense, and submitted <em>From Seeds to Leads</em> (C2 discovery through DNS expansion).</p></li>
     <li><span class="news-when">Sep 2026</span><p>Submitted two machine-unlearning papers: <em>Value Suppression</em> to <strong>IEEE SaTML 2027</strong> and <em>PALMU</em> to <strong>ICLR 2027</strong>.</p></li>
     <li><span class="news-when">Fall 2026</span><p>Coached 15 student startup teams (75 students) in CS 175, Entrepreneurship in Computing.</p></li>
     <li><span class="news-when">Jan 2026</span><p>Submitted <em>HealthLS</em>, on the public-health impact of data centers, to <strong>IEEE Transactions on Sustainable Computing</strong>.</p></li>
